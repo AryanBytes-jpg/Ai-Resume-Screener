@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Screener</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>AI Resume Screener</h2>
+        <form method="POST" action="/match" enctype="multipart/form-data">
+            <label>Job Description:</label>
+            <textarea name="job_desc" rows="6"></textarea>
+
+            <label>Upload Resume (PDF/DOCX):</label>
+            <input type="file" name="resume">
+
+            <button type="submit">Check Match</button>
+        </form>
+
+        <div id="result">
+            {% if score %}
+                <h3 style="color: {% if score > 70 %}green{% elif score > 40 %}orange{% else %}red{% endif %};">
+                    Match Score: {{ score }}%
+                </h3>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

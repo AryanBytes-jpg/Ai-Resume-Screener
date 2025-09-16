@@ -1,0 +1,89 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Form Container */
+.container {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+}
+
+/* Headings */
+h2 {
+    margin-bottom: 20px;
+    color: #2d3436;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin: 15px 0 5px;
+    text-align: left;
+    color: #2d3436;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dfe6e9;
+    border-radius: 8px;
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* File Input */
+input[type="file"] {
+    margin-top: 10px;
+}
+
+/* Button Styling */
+button {
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: #0984e3;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #74b9ff;
+}
+
+/* Result Section */
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    textarea {
+        min-height: 80px;
+    }
+    button {
+        width: 100%;
+    }
+}
